@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 20,
-  "latestVersionName": "1.6",
+  "latestVersionCode": 21,
+  "latestVersionName": "1.7",
   "minRequiredVersionCode": 9,
-  "releaseNotes": "• ترقية كاملة للأداء والتوافق مع أحدث معايير Android 15 و Android 16\n• دعم كامل لمعيار الذاكرة الحديث (16 Ko) مع تخفيض حجم التطبيق بنسبة 20%\n• إضافة بطاقة تقييم مباشرة وسهلة لمشاركة آرائكم ودعم التطبيق على Google Play ⭐\n• تحسين سرعة واستقرار التنزيلات وعرض الإعلانات بسلاسة فائقة دون أي تأخير",
-  "releaseNotesFr": "• Mise à niveau complète et compatibilité totale avec Android 15 et Android 16\n• Prise en charge officielle des tailles de page mémoire 16 Ko et réduction de la taille de l'application de 20%\n• Ajout d'une option directe pour noter et donner votre avis sur Google Play ⭐\n• Optimisation de la stabilité des téléchargements et affichage ultra-fluide des annonces sans latence",
-  "releaseNotesEn": "• Full upgrade and complete compatibility with Android 15 and Android 16\n• Official support for 16 KB memory page size requirements and 20% smaller app size\n• Added direct Google Play rating option to easily share your feedback ⭐\n• Improved download stability and ultra-smooth ad experience without delays",
+  "releaseNotes": "• تحسين كبير لأداء واستقرار التنزيلات وسرعة فتح التطبيق\n• تحسين عرض الإعلانات وتجربة الاستخدام بسلاسة أكبر\n• إضافة نافذة ذكية وسريعة لمشاركة تقييمك ودعم التطبيق على Google Play ⭐\n• إصلاحات عامة لتحسين الاستقرار على أحدث أجهزة أندرويد",
+  "releaseNotesFr": "• Amélioration majeure des performances, de la stabilité des téléchargements et du démarrage\n• Expérience d'affichage plus fluide et optimisée\n• Ajout d'une option rapide pour partager votre avis sur Google Play ⭐\n• Corrections diverses et meilleure stabilité sur Android 15 et 16",
+  "releaseNotesEn": "• Major performance, download stability, and faster startup improvements\n• Smoother overall experience and optimized ad delivery\n• Added a smart, quick way to rate and support the app on Google Play ⭐\n• General bug fixes and improved stability on Android 15 and 16",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.novasoftware.novadownloader",
   "directDownloadUrl": "https://raw.githubusercontent.com/medbou-gh/NovaDownloader/main/NovaDownloader-Mobile/NovaDownloader-Mobile.apk",
   "isMandatory": false
